@@ -27,7 +27,7 @@ export default function App() {
         <div className="container header">
 
           <div className="logo">
-            <img src="/images/logo.png" alt="Nexura logo" />
+            <img src="/images/logo2.png" alt="Nexura logo" />
             <div>
               <h2>{company.name}</h2>
               <div style={{ opacity: .85, fontSize: '0.95rem' }}>
