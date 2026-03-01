@@ -56,7 +56,7 @@ body {
 }
 
 .logo img {
-  width: 180px;
+  width: 360px;
   height: auto;
   object-fit: contain;
   background: #9A0002; /* same as header */
@@ -268,7 +268,7 @@ footer a:hover {
   }
 
   .logo img {
-    width: 90px;
+    width: 180px;
   }
 
   .logo h2 {
